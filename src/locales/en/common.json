@@ -1,0 +1,257 @@
+{
+  "site": {
+    "title": "Risū & Oak",
+    "metaTitle": "Risū & Oak | San Francisco Wood-Fired Dining",
+    "description": "Reserve your table at Risū & Oak. Experience seasonal wood-fired cuisine in San Francisco. View our tasting menu."
+  },
+  "hero": {
+    "title": "Seasonal Wood-Fired Dining",
+    "location": "San Francisco"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "Established 2026",
+    "description": "Risū & Oak represents the harmony between nature's bounty and the warmth of wood-fired cooking. We source exclusively from the foggy coasts of Northern California, bringing the essence of the wild to your plate.",
+    "philosophy": "We believe in the purity of ingredients and the transformative power of fire. Every dish tells a story of the season.",
+    "chef": {
+      "name": "Chef Elena Sato",
+      "title": "Executive Chef",
+      "bio": "With over 15 years of experience in Michelin-starred kitchens across Tokyo and San Francisco, Chef Sato brings a unique Japanese-Californian perspective to wood-fired cuisine."
+    }
+  },
+  "menu": {
+    "title": "Our Menus",
+    "filters": {
+      "v": "Vegetarian",
+      "gf": "Gluten Free"
+    },
+    "categories": {
+      "dinner": "Dinner",
+      "wine": "Wine List",
+      "cocktails": "Cocktails",
+      "dessert": "Dessert"
+    },
+    "items": {
+      "dinner": [
+        {
+          "name": "Charred Octopus",
+          "price": "$24",
+          "description": "Romesco, burned lemon, chili oil",
+          "dietary": ["gf"]
+        },
+        {
+          "name": "Heirloom Carrots",
+          "price": "$16",
+          "description": "Whipped feta, honey, za'atar, mint",
+          "dietary": ["v", "gf"]
+        },
+        {
+          "name": "Wood-Fired Ribeye",
+          "price": "$65",
+          "description": "Bone marrow butter, frites, rosemary",
+          "dietary": ["gf"]
+        },
+        {
+          "name": "Market Fish",
+          "price": "$42",
+          "description": "Seasonal succotash, beurre blanc, fennel",
+          "dietary": ["gf"]
+        },
+        {
+          "name": "Wild Mushroom Risotto",
+          "price": "$32",
+          "description": "Porcini, parmesan, truffle oil, thyme",
+          "dietary": ["v", "gf"]
+        },
+        {
+          "name": "Roasted Duck Breast",
+          "price": "$38",
+          "description": "Blackberry gastrique, parsnip puree, kale",
+          "dietary": ["gf"]
+        }
+      ],
+      "wine": [
+        {
+          "name": "Pinot Noir, Russian River",
+          "price": "$18 / $72",
+          "description": "Notes of cherry, cola, and forest floor. 2023.",
+          "dietary": ["v", "gf"]
+        },
+        {
+          "name": "Chardonnay, Sonoma Coast",
+          "price": "$16 / $64",
+          "description": "Crisp apple, lemon curd, subtle oak. 2024.",
+          "dietary": ["v", "gf"]
+        },
+        {
+          "name": "Cabernet Sauvignon, Napa",
+          "price": "$22 / $88",
+          "description": "Black currant, tobacco, cedar. 2021.",
+          "dietary": ["v", "gf"]
+        }
+      ],
+      "cocktails": [
+        {
+          "name": "The Fog Belt",
+          "price": "$16",
+          "description": "Gin, sage, lime, egg white, fog mist",
+          "dietary": ["v", "gf"]
+        },
+        {
+          "name": "Smoked Old Fashioned",
+          "price": "$18",
+          "description": "Bourbon, maple, walnut bitters, hickory smoke",
+          "dietary": ["v", "gf"]
+        },
+        {
+          "name": "Spicy Mezcalita",
+          "price": "$17",
+          "description": "Mezcal, grilled pineapple, jalapeño, agave",
+          "dietary": ["v", "gf"]
+        }
+      ],
+      "dessert": [
+        {
+          "name": "Dark Chocolate Tart",
+          "price": "$14",
+          "description": "Sea salt, olive oil, whipped crème fraîche",
+          "dietary": ["v"]
+        },
+        {
+          "name": "Burnt Basque Cheesecake",
+          "price": "$12",
+          "description": "Seasonal fruit compote",
+          "dietary": ["v", "gf"]
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "title": "Visual Proof",
+    "description": "Immerse yourself in the atmosphere of Risū & Oak, where rustic meets refined."
+  },
+  "reservation": {
+    "title": "Reservations",
+    "description": "Secure your table for an evening of wood-fired harmony.",
+    "form": {
+      "date": "Date",
+      "time": "Time",
+      "guests": "Guests",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "requests": "Special Requests (Optional)",
+      "submit": "Request Reservation",
+      "submitting": "Processing...",
+      "success": "Reservation requested successfully! We will confirm via email shortly.",
+      "error": "There was an error submitting your request. Please try again or call us."
+    },
+    "urgency": "Tables for tonight are limited.",
+    "cancellation": "Easy cancellation up to 24 hours in advance."
+  },
+  "testimonials": {
+    "title": "What Our Guests Say"
+  },
+  "location": {
+    "title": "Location & Hours",
+    "description": "Find us in the heart of SoMa.",
+    "address": "123 Mission St, San Francisco, CA 94105",
+    "getDirections": "Get Directions",
+    "parking": "Valet parking available on Mission St. Public garage located on Main St.",
+    "contact": {
+      "phone": "(415) 555-0123",
+      "email": "hello@risuandoak.com"
+    },
+    "hours": {
+      "heading": "Opening Hours",
+      "weekdays": "Tuesday - Sunday",
+      "time": "5:00 PM - 10:00 PM",
+      "happyHour": "Happy Hour: 4:00 PM - 6:00 PM"
+    }
+  },
+  "events": {
+    "title": "Events & Specials",
+    "subtitle": "Join Us",
+    "description": "From intimate chef's tables to lively winemaker dinners, experience Risū & Oak in a new light.",
+    "cta": "Inquire Now"
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "Our Story",
+    "story": "Story",
+    "privateDining": "Private Dining",
+    "reservations": "Reservations",
+    "location": "Location"
+  },
+  "cta": {
+    "reserve": "Reserve a Table",
+    "viewMenu": "View Menu"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "backToTop": "Back to top",
+    "openMenu": "Open main menu",
+    "closeMenu": "Close main menu"
+  },
+  "newsletterModal": {
+    "title": "A Gift from the Kitchen",
+    "description": "Join our newsletter for exclusive chef's table invites and seasonal menu previews.",
+    "emailPlaceholder": "Your email address",
+    "submit": "Subscribe",
+    "noThanks": "No thanks",
+    "dontShowAgain": "Don't show this again",
+    "success": "Thank you! You're on the list."
+  },
+  "orderOnline": {
+    "title": "Order Online",
+    "delivery": "Delivery",
+    "pickup": "Pickup",
+    "deliveryPartners": "Delivery Partners",
+    "pickupTime": "Select Pickup Time",
+    "asap": "As soon as possible",
+    "schedule": "Schedule for later",
+    "close": "Close",
+    "orderNow": "Order Now"
+  },
+  "error404": {
+    "title": "Off the Map",
+    "description": "It seems you've wandered off the path. The page you are looking for has not been found.",
+    "returnHome": "Return Home",
+    "reserveTable": "Reserve a Table"
+  },
+  "demoDisclaimer": {
+    "title": "This is a Demo Website",
+    "description": "You are viewing a sample restaurant website template. The link you clicked is a placeholder and does not lead to a real destination. This restaurant (Risū & Oak) is fictional and created for demonstration purposes only.",
+    "iUnderstand": "I Understand",
+    "dontShowAgain": "Don't show this again"
+  },
+  "footer": {
+    "newsletter": {
+      "heading": "Join the inner circle",
+      "placeholder": "Email address",
+      "button": "Subscribe"
+    },
+    "contact": {
+      "heading": "Contact",
+      "address": "123 Mission St, San Francisco, CA 94105",
+      "phone": "(415) 555-0123",
+      "email": "hello@risuandoak.com"
+    },
+    "hours": {
+      "heading": "Hours",
+      "weekdays": "Tue - Sun: 5pm - 10pm",
+      "happyHour": "Happy Hour: 4pm - 6pm"
+    },
+    "social": {
+      "heading": "Follow Us",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    },
+    "legal": {
+      "copyright": "© {{year}} Risū & Oak. All rights reserved.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  }
+}
