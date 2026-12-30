@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risū &amp; Oak | Ninety seconds in the fire</title>
+<meta name="description" content="A restaurant page where a pizza goes into the wood oven and comes out ninety seconds later as you scroll.">
+<link rel="icon" href="img/pizza.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Risū &amp; Oak</a>
+  <nav aria-label="Main"><a href="#make">The oven</a><a href="#menu">Menu</a><a href="#about">The kitchen</a><a href="#find">A table</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far" aria-hidden="true"></div>
+  <h1><span><i>Oak, fire,</i></span> <span><i>dinner</i></span></h1>
+  <div class="say"><p>One wood oven, seven dishes, and a cook who does not like to talk before noon.</p><a class="btn" href="#menu">See the menu</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="mouth"><path d="M110 440V330A190 190 0 0 1 490 330V440Z"/></clipPath><radialGradient id="heat" cx=".5" cy=".9" r=".8"><stop stop-color="#ff9a3c"/><stop offset=".6" stop-color="#b8431a"/><stop offset="1" stop-color="#3a1206"/></radialGradient></defs>
+<path d="M30 560V320A270 270 0 0 1 570 320V560Z" fill="#8c3b22"/><g stroke="#6b2a16" stroke-width="5" fill="none"><path d="M300 50V140M170 82L216 162M430 82L384 162M78 176L148 224M522 176L452 224M36 292L112 306M564 292L488 306M30 380H110M570 380H490M30 500H570M130 440V500M230 440V500M370 440V500M470 440V500M80 500V560M180 500V560M300 500V560M420 500V560M520 500V560"/></g><path d="M110 440V330A190 190 0 0 1 490 330V440Z" fill="#1c0b05"/><g clip-path="url(#mouth)"><rect id="hot" x="100" y="130" width="400" height="320" fill="url(#heat)"/><g id="fire"><path class="fl" d="M124 430q-14-50 14-85 4 20 12 16-6-46 14-170 6 40 20 85 20 40 4 85Z" fill="#ff7a1f"/><path class="fl" d="M179 430q-14-50 14-60 4 20 12 16-6-46 14-120 6 40 20 60 20 40 4 60Z" fill="#ffc14a"/><path class="fl" d="M374 430q-14-50 14-65 4 20 12 16-6-46 14-130 6 40 20 65 20 40 4 65Z" fill="#ffc14a"/><path class="fl" d="M424 430q-14-50 14-90 4 20 12 16-6-46 14-180 6 40 20 90 20 40 4 90Z" fill="#ff7a1f"/></g></g><rect x="84" y="436" width="432" height="26" fill="#d8c3a2"/>
+<g id="pz"><ellipse id="crust" rx="128" ry="42" fill="#f0d9ae"/><ellipse id="cheese" rx="104" ry="31" fill="#f6e7c4"/><g id="tops"><circle cx="-58" cy="-14" r="15" fill="#c8321f"/><circle cx="-14" cy="-22" r="15" fill="#c8321f"/><circle cx="40" cy="-16" r="15" fill="#c8321f"/><circle cx="70" cy="2" r="15" fill="#c8321f"/><circle cx="12" cy="8" r="15" fill="#c8321f"/><circle cx="-36" cy="12" r="15" fill="#c8321f"/></g><path id="basil" d="M-20-8q14-14 26 0-14 12-26 0M44 4q14-12 24 2-14 10-24-2M-64 6q12-12 22 0-10 10-22 0" fill="#2f8a3c"/></g><g id="peel"><path d="M-150 14H150L128 40H-128Z" fill="#c79457"/><rect x="-14" y="38" width="28" height="200" fill="#a87742"/></g><g id="steam" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M240 470q-18-24 0-46t0-46M300 460q-18-24 0-46t0-46M360 470q-18-24 0-46t0-46"/></g></svg><b id="sec">0 s</b></div>
+  <div><h2>Ninety seconds</h2><ol id="steps">
+    <li><h3>Two days old</h3><p>That is the dough. It slept in the cellar.</p></li>
+    <li><h3>In it goes</h3><p>Four hundred and fifty degrees. Mind your eyebrows.</p></li>
+    <li><h3>One turn</h3><p>Halfway round, or one side sulks.</p></li>
+    <li><h3>Out</h3><p>Basil goes on last. Now nobody speaks.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Menu</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Two people and a fire</h2><p class="rise">One of them came from Osaka, the other from a farm with too many oak trees. That is the name, and also the menu.</p><p class="rise">We buy in the morning and cook until it is gone.</p></div>
+  <div class="pic2 rise"><img src="img/chef.webp" alt="A cook in an apron plates food under copper lamps" width="650" height="1000" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/room.webp" alt="A dark dining room with blue chairs" width="600" height="600" loading="lazy"></div>
+  <div><h2 class="rise">The long table is for anyone</h2><p class="rise">Eight seats are never booked. Come, sit down, say hello. For the rest, send us your order and a time.</p><p class="rise"><a class="btn" href="#menu">Choose dinner</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(19vw,304px)"><span style="--i:0">R</span><span style="--i:1">i</span><span style="--i:2">s</span><span style="--i:3">ū</span><span style="--i:4"> </span><span style="--i:5">+</span><span style="--i:6"> </span><span style="--i:7">O</span><span style="--i:8">a</span><span style="--i:9">k</span></p><div class="wrap foot"><p>The fire goes out at eleven.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your table</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Send to the kitchen</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
